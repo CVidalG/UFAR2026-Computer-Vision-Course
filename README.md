@@ -38,7 +38,11 @@
 ### Annotation
 
 - Zhao, X., et al. (2023). [Fast Segment Anything](https://arxiv.org/abs/2306.12156). *arXiv:2306.12156*.
+
+### Applications
+
 - Vidal-Gorène, C. (2026). [Heritage Annotator](https://huggingface.co/spaces/calfa-ai/heritage-annotator). *Hugging Face Space*.
+- Calfa (2026). [HTR · VLM as Annotator](https://huggingface.co/spaces/calfa-ai/htr-vlm-annotator). *Hugging Face Space*.
 
 ### Libraries and tools
 
